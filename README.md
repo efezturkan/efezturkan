@@ -5,14 +5,14 @@ I take ideas from specification to production, with tests, CI and release checks
 
 ## Selected work
 
-### Crosscut: offline cinema trivia and strategy game for iPhone
-[**Play on the web**](https://crosscutgame.vercel.app) · [Source code](https://github.com/efezturkan/cine-tactico)
+### Crosscut: cinema trivia and strategy game, live on the App Store
+[**App Store**](https://apps.apple.com/app/crosscut-cinema-duel/id6840294898) · [**Play on the web**](https://crosscutgame.vercel.app) · [Source code](https://github.com/efezturkan/cine-tactico)
 
 | | |
 |---|---|
-| **Product** | 3×3 strategy board with four game modes, a daily shared board and bots. No account, no ads, no network required. |
+| **Product** | 3×3 strategy board with bots, a daily shared board and optional online matches and private rooms. Offline play needs no account; no ads. |
 | **Stack** | Next.js 14 (static export), React 18, TypeScript, Tailwind CSS, Capacitor 8 |
-| **Engineering** | UI-independent pure-TypeScript game engine, regression test suite, Playwright end-to-end tests, GitHub Actions CI, automated bundle checks before release |
+| **Engineering** | UI-independent pure-TypeScript game engine, 95-suite regression tests, Playwright end-to-end tests, GitHub Actions CI, server-validated online play, automated bundle checks before each release |
 | **Data** | Film catalogue derived from Wikidata (CC0); no copyrighted posters or stills shipped |
 
 ### Bulveral: marketplace for home health and care services <sub>in active development</sub>
