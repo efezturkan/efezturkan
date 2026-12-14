@@ -16,7 +16,9 @@ Cinema trivia and strategy game for iPhone. Two clues cross on a 3×3 board and 
 | Data | Film catalogue derived from Wikidata (CC0); no posters or film stills |
 
 ### Bulveral, in development
-Marketplace that connects independent professionals and care providers with people looking for home health and care services. Providers go live only after administrative approval. The API handles consent, visibility rules and audit logging, and the repository documents its security and KVKK approach. The source is private.
+[Case study](https://github.com/efezturkan/bulveral-case-study)
+
+Marketplace that connects independent professionals and care providers with people looking for home health and care services. Providers go live only after administrative approval. The API handles consent, visibility rules and audit logging, and the repository documents its security and KVKK approach. The source is private; the case study covers the problem, design decisions and architecture.
 
 | | |
 |---|---|
