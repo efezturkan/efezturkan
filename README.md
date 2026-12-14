@@ -1,31 +1,23 @@
 # Efe Öztürkan
 
-Full-stack developer. I build TypeScript products from typed APIs to iOS apps, and I take them from specification to release with tests and CI at every step.
+Full-stack developer. I work in TypeScript, on the API, the web app and the iOS build.
 
-## Selected work
+## Crosscut
 
-### Crosscut, live on the App Store
-[App Store](https://apps.apple.com/app/crosscut-cinema-duel/id6840294898) · [Play on the web](https://crosscutgame.vercel.app) · [Source code](https://github.com/efezturkan/cine-tactico)
+A movie trivia and strategy game for iPhone, on the App Store. Two clues cross on a 3×3 board and you have 12 seconds to name the film that fits both. There are bots, a daily board, online matches and private rooms.
 
-Cinema trivia and strategy game for iPhone. Two clues cross on a 3×3 board and you have 12 seconds to name the film that fits both. It has bots, a daily board shared by all players, and online matches and private rooms. Offline play needs no account.
+[App Store](https://apps.apple.com/app/crosscut-cinema-duel/id6840294898) · [Play on the web](https://crosscutgame.vercel.app) · [Source](https://github.com/efezturkan/cine-tactico)
 
-| | |
-|---|---|
-| Stack | Next.js 14 (static export), React 18, TypeScript, Tailwind CSS, Capacitor 8 |
-| Engineering | Pure-TypeScript game engine independent of the UI, 95 test suites, Playwright end-to-end tests, GitHub Actions CI, server-validated online play, checks on the compiled bundle before each release |
-| Data | Film catalogue derived from Wikidata (CC0); no posters or film stills |
+Built with Next.js, React, TypeScript, Tailwind CSS and Capacitor. The game engine is plain TypeScript with no UI code. It has 95 test suites and Playwright tests, and CI runs on GitHub Actions. The film data comes from Wikidata.
 
-### Bulveral, in development
-[Case study](https://github.com/efezturkan/bulveral-case-study)
+## Bulveral
 
-Marketplace that connects independent professionals and care providers with people looking for home health and care services. Providers go live only after administrative approval. The API handles consent, visibility rules and audit logging, and the repository documents its security and KVKK approach. The source is private; the case study covers the problem, design decisions and architecture.
+A marketplace that connects independent professionals and care providers with people who need home health and care services. In development. Providers go live only after an admin approves them, and the API records consent and keeps an audit log.
 
-| | |
-|---|---|
-| API | Fastify 5, Drizzle ORM, Zod contracts shared with the web client, PostgreSQL and Auth on Supabase |
-| Web | Next.js 16, React 19; customer, provider and admin interfaces |
-| Delivery | Docker production stack, idempotent migrations, preflight checks, Playwright smoke tests |
+[Case study](https://github.com/efezturkan/bulveral-case-study). The source is private.
 
-## Tools
+Built with Fastify, Drizzle, Zod and PostgreSQL on Supabase for the API, and Next.js for the web app. It runs in Docker and has Playwright smoke tests.
 
-TypeScript, React, Next.js, Fastify, PostgreSQL, Supabase, Tailwind CSS, Capacitor, Playwright, Docker, GitHub Actions, Vercel.
+## Contact
+
+X: [@efezturkan](https://x.com/efezturkan)
