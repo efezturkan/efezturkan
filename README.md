@@ -20,4 +20,4 @@ Built with Fastify, Drizzle, Zod and PostgreSQL on Supabase for the API, and Nex
 
 ## Contact
 
-X: [@efezturkan](https://x.com/efezturkan)
+[LinkedIn](https://www.linkedin.com/in/efe-ozturkan/) · [X (@efezturkan)](https://x.com/efezturkan)
