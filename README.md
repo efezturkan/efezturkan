@@ -1,6 +1,6 @@
 # Efe Öztürkan
 
-Full-stack developer. I work in TypeScript, on the API, the web app and the iOS build.
+Management Information Systems graduate (Ankara Medipol University). I build software products and take them from requirements to release, in TypeScript across the API, the web app and iOS.
 
 ## Crosscut
 
@@ -12,7 +12,7 @@ Built with Next.js, React, TypeScript, Tailwind CSS and Capacitor. The game engi
 
 ## Bulveral
 
-A marketplace that connects independent professionals and care providers with people who need home health and care services. In development. Providers go live only after an admin approves them, and the API records consent and keeps an audit log.
+I founded Bulveral and am building it: a marketplace that connects independent professionals and care providers with people who need home health and care services. It is in development. Providers go live only after an admin approves them, and the API records consent and keeps an audit log.
 
 [Case study](https://github.com/efezturkan/bulveral-case-study). The source is private.
 
