@@ -1,23 +1,14 @@
 # Efe Öztürkan
 
-Management Information Systems graduate (Ankara Medipol University). I build software products and take them from requirements to release, in TypeScript across the API, the web app and iOS.
+Management Information Systems graduate from Ankara Medipol University. I work between a business need and the system that answers it: understand the process, write the requirements, then build and ship.
 
-## Crosscut
+**Products**
 
-A movie trivia and strategy game for iPhone, on the App Store. Two clues cross on a 3×3 board and you have 12 seconds to name the film that fits both. There are bots, a daily board, online matches and private rooms.
+- [KinoKnot](https://kinoknot.com), formerly Crosscut. A two player film trivia game on the web and the [App Store](https://apps.apple.com/app/id6840294898), where the server referees every online match. [How it is built](https://github.com/efezturkan/kinoknot-case-study)
+- Bulveral, a home health and care marketplace I founded, with consent recorded as data and sensitive actions logged. In development. [How it is built](https://github.com/efezturkan/bulveral-case-study)
 
-[App Store](https://apps.apple.com/app/crosscut-cinema-duel/id6840294898) · [Play on the web](https://crosscutgame.vercel.app) · [Source](https://github.com/efezturkan/crosscut)
+**Interests**
 
-Built with Next.js, React, TypeScript, Tailwind CSS and Capacitor. The game engine is plain TypeScript with no UI code. It has 95 test suites and Playwright tests, and CI runs on GitHub Actions. The film data comes from Wikidata.
+Business and systems analysis. Process automation with AI agents. Data and reporting. Fintech. Privacy and security by design.
 
-## Bulveral
-
-I founded Bulveral and am building it: a marketplace that connects independent professionals and care providers with people who need home health and care services. It is in development. Providers go live only after an admin approves them, and the API records consent and keeps an audit log.
-
-[Case study](https://github.com/efezturkan/bulveral-case-study). The source is private.
-
-Built with Fastify, Drizzle, Zod and PostgreSQL on Supabase for the API, and Next.js for the web app. It runs in Docker and has Playwright smoke tests.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/efe-ozturkan/) · [X (@efezturkan)](https://x.com/efezturkan)
+[LinkedIn](https://www.linkedin.com/in/efe-ozturkan/) · [X](https://x.com/efezturkan)
